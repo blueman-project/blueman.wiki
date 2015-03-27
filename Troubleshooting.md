@@ -17,6 +17,8 @@ To retrieve useful information, the best starting point is to run `blueman-apple
 
 There will be plenty of output in the Terminal window, also including messages from blueman-manager. If you're unsure how to get behind a given problem, please provide the full output in your error report.
 
+The blueman-report tool is a simple helper to log blueman output. It also provides a way to comment on the steps you take while creating the log and uploads the commented log file.
+
 ## No adapter or not able to turn on bluetooth
 
 Test if your device is recognized by BlueZ using `bluez-test-adapater list` (BlueZ 4) or `bluetoothctl list` (BlueZ 5).
