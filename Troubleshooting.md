@@ -23,4 +23,15 @@ The blueman-report tool is a simple helper to log blueman output. It also provid
 
 Test if your device is recognized by BlueZ using `bluez-test-adapater list` (BlueZ 4) or `bluetoothctl list` (BlueZ 5).
 
-If not, you either have some hardware killswitch enabled or the device is not supported by the Linux bluetooth stack. To check the later, you can find the hardware ID with `lsusb` or `lspci` depending on the interface to google for it.
+If not, you either have some hardware killswitch enabled or the device is not supported by the Linux bluetooth stack. To check the later, you can find the hardware ID with `lsusb` or `lspci` depending on the interface to google for it.  
+  
+## Turn on bluetooth device on boot  
+  
+If you require turning on your bluetooth device at boot time automatically, for instance when you require keyboard / mouse support. You can add a **udev** rule to enable that. Additionally, you need to make sure you have the package **bluez-utils** installed.  
+  
+Add the following line to the file:  
+***/lib/udev/rules.d/50-bluetooth-hci-auto-poweron.rules*** (Might be on /etc/udev depending on your distribution, be sure to verify that.  
+  
+```
+ACTION=="add", SUBSYSTEM=="bluetooth", KERNEL=="hci[0-9]*", RUN+="/bin/hciconfig %k up"
+```
