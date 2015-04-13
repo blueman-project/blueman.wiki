@@ -29,9 +29,7 @@ If not, you either have some hardware killswitch enabled or the device is not su
   
 If you require turning on your bluetooth device at boot time automatically, for instance when you require keyboard / mouse support. You can add a **udev** rule to enable that. Additionally, you need to make sure you have the package **bluez-utils** installed.  
   
-Add the following line to the file:  
-***/lib/udev/rules.d/50-bluetooth-hci-auto-poweron.rules*** (Might be on /etc/udev depending on your distribution, be sure to verify that.  
-  
+Create a file in ``/etc/udev/rules.d/`` (eg 50-bluetooth-hci-auto-poweron.rules) with the following content.  
 ```
 ACTION=="add", SUBSYSTEM=="bluetooth", KERNEL=="hci[0-9]*", RUN+="/bin/hciconfig %k up"
 ```
