@@ -14,11 +14,7 @@ blueman supports using a libnotify compatible notification server. There's a [li
 
 ## OBEX file transfer
 
-Sending and receiving files is done using an OBEX service. Initially this service was provided by obex-data-server. As of today sending files has been ported to obexd and receiving is currently being ported as well.
-
-obexd is an integrated component of BlueZ 5. BlueZ 4 can be used with separate obexd 0.xx packages.
-
-Receiving files with BlueZ 5 and obex-data-server requires bluetoothd to be started with the --compat option to provide the /var/run/sdp socket and obex-data-server to have access to that socket.
+Sending and receiving files is done using an OBEX service via obexd. obexd is an integrated component of BlueZ 5. BlueZ 4 can be used with separate obexd 0.xx packages. Note that receiving files will not work with the later if obexd is started with a custom root path option as blueman cannot find out the effective root path and expects it to be the default /tmp.
 
 blueman can use a file browser for browsing files on a remote device. The command for this can be customized in the local services settings. Most file browsers provide this OBEX FTP support using gvfs which in terms makes use of obex-data-server. This works only with BlueZ 4 and was thus removed from gvfs completely in version 1.23.92. blueman 2.1 will drop support for browsing files.
 
