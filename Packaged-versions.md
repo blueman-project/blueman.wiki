@@ -17,7 +17,7 @@ The `apt-transport-https` package is required for https sources.
 
 ## Fedora
 
-The [official blueman package](https://admin.fedoraproject.org/pkgdb/package/blueman/) is currently retired. [Bug 1171517](https://bugzilla.redhat.com/show_bug.cgi?id=1171517) is a request to re-add it.
+The [official blueman package](https://admin.fedoraproject.org/pkgdb/package/blueman/) is currently retired. [Bug 1171517](https://bugzilla.redhat.com/show_bug.cgi?id=1171517) is a request to re-add it and it's currently in review (see [Bug 489564](https://bugzilla.redhat.com/show_bug.cgi?id=489564#c62)).
 
 Third-party yum repository with git snapshot versions: https://copr.fedoraproject.org/coprs/heikoada/blueman-git/
 
