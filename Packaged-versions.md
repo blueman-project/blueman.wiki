@@ -41,7 +41,7 @@ See Debian for git snapshots.
 
 ## openSUSE
 
-The [blueman package](http://software.opensuse.org/package/blueman?search_term=blueman) is currently not part of the official repositories, but there are builds by different users.
+The [blueman package](http://software.opensuse.org/package/blueman) is currently not part of the official repositories, but there are builds by different users.
 
 ## Oracle Linux
 
