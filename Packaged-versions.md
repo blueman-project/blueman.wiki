@@ -51,6 +51,10 @@ The Fedora package is available via [EPEL](https://fedoraproject.org/wiki/EPEL).
 
 The Fedora package is available via [EPEL](https://fedoraproject.org/wiki/EPEL).
 
+## ROSA
+
+[Official blueman package](https://abf.rosalinux.ru/import/blueman)
+
 ## Scientific Linux
 
 The Fedora package is available via [EPEL](https://fedoraproject.org/wiki/EPEL).
