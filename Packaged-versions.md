@@ -1,6 +1,6 @@
 ## Arch Linux
 
-[Official blueman package](https://aur.archlinux.org/packages/blueman/)
+[Official blueman package](https://www.archlinux.org/packages/?q=blueman)
 
 Official git snapshot package: [blueman-git](https://aur.archlinux.org/packages/blueman-git/)
 
