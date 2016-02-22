@@ -38,7 +38,7 @@ BlueZ 4
 TODO
 ```
 
-If there are no devices listed you either have,
+If there are no controllers listed you either have,
  * A hardware killswitch enabled, usually called "airplane mode".
  * The adapter is not supported by the Linux bluetooth stack.
 
