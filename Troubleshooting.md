@@ -21,9 +21,28 @@ The blueman-report tool is a simple helper to log blueman output. It also provid
 
 ## No adapter or not able to turn on bluetooth
 
-Test if your device is recognized by BlueZ using `bluez-test-adapater list` (BlueZ 4) or `bluetoothctl list` (BlueZ 5).
+To test if your device is recognized by BlueZ you can use tools that list all Bluetooth devices on your machine. The following command are supposed to be run from a __terminal__.
+ * For BlueZ version 4 run: `bluez-test-adapater list`
+ * For Bluez version 5 run `bluetoothctl list`
 
-If not, you either have some hardware killswitch enabled or the device is not supported by the Linux bluetooth stack. To check the later, you can find the hardware ID with `lsusb` or `lspci` depending on the interface to google for it.  
+Example output,
+BlueZ 5
+```
+# bluetoothctl list
+[NEW] Controller 00:02:72:C5:BB:B4 infirit [default]
+[NEW] Device 6C:83:36:B9:C6:D6 Galaxy Nexus
+```
+
+BlueZ 4
+```
+TODO
+```
+
+If there are no devices listed you either have,
+ * A hardware killswitch enabled, usually called "airplane mode".
+ * The adapter is not supported by the Linux bluetooth stack.
+
+To check the later, you can find the hardware ID with `lsusb` or `lspci` depending on the interface to google for it.
   
 ## Turn on bluetooth device on boot  
   
