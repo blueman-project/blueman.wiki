@@ -22,7 +22,7 @@ The blueman-report tool is a simple helper to log blueman output. It also provid
 ## No adapter or not able to turn on bluetooth
 
 To test if your device is recognized by BlueZ you can use tools that list all Bluetooth devices on your machine. The following command are supposed to be run from a __terminal__.
- * For BlueZ version 4 run: `bluez-test-adapater list`
+ * For BlueZ version 4 run: `bluez-test-adapter list`
  * For Bluez version 5 run `bluetoothctl list`
 
 Example output,
@@ -35,7 +35,19 @@ BlueZ 5
 
 BlueZ 4
 ```
-TODO
+# bluez-test-adapter list
+ [ /org/bluez/740/hci0 ]
+    Name = vbox-xubuntu-0
+    Powered = 1
+    Devices = dbus.Array([dbus.ObjectPath('/org/bluez/740/hci0/dev_6C_83_36_B9_C6_D6'), dbus.ObjectPath('/org/bluez/740/hci0/dev_7C_2F_80_3B_AF_AB'), dbus.ObjectPath('/org/bluez/740/hci0/dev_14_99_E2_02_67_9A')], signature=dbus.Signature('o'), variant_level=1)
+    DiscoverableTimeout = 0
+    PairableTimeout = 0
+    Discoverable = 1
+    Address = 00:02:72:C5:BB:B4
+    Discovering = 0
+    Pairable = 1
+    Class = 0x000000
+    UUIDs = dbus.Array([dbus.String(u'00001000-0000-1000-8000-00805f9b34fb'), dbus.String(u'00001001-0000-1000-8000-00805f9b34fb'), dbus.String(u'0000112d-0000-1000-8000-00805f9b34fb'), dbus.String(u'00001112-0000-1000-8000-00805f9b34fb'), dbus.String(u'0000111f-0000-1000-8000-00805f9b34fb'), dbus.String(u'0000111e-0000-1000-8000-00805f9b34fb'), dbus.String(u'0000110c-0000-1000-8000-00805f9b34fb'), dbus.String(u'0000110e-0000-1000-8000-00805f9b34fb'), dbus.String(u'0000110a-0000-1000-8000-00805f9b34fb'), dbus.String(u'0000110b-0000-1000-8000-00805f9b34fb')], signature=dbus.Signature('s'), variant_level=1)
 ```
 
 If there are no controllers listed you either have,
