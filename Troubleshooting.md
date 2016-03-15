@@ -56,6 +56,14 @@ If there are no controllers listed you either have,
 
 To check the later, you can find the hardware ID with `lsusb` or `lspci` depending on the interface to google for it.
   
+## A2DP audio device PAIRED but fails to connect.
+  
+  If the device pairs properly but fails to connect it may be that you need to install packages and/or enable options in BlueZ. For A2DP to work you need the pulseaudio bluetooth module installed and enabled. There are two good wiki pages from Debian [1] and Arch [2] that cover most, if not all, that is needed to set this up.
+  
+  [1] https://wiki.debian.org/BluetoothUser/a2dp
+
+  [2] https://wiki.archlinux.org/index.php/Bluetooth_headset
+  
 ## Turn on bluetooth device on boot  
   
 If you require turning on your bluetooth device at boot time automatically, for instance when you require keyboard / mouse support. You can add a **udev** rule to enable that. Additionally, you need to make sure you have the package **bluez-utils** installed.  
