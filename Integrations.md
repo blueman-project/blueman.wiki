@@ -18,6 +18,10 @@ Sending and receiving files is done using an OBEX service via obexd. obexd is an
 
 blueman can use a file browser for browsing files on a remote device. The command for this can be customized in the local services settings. Most file browsers provide this OBEX FTP support using gvfs which in terms makes use of obex-data-server. This works only with BlueZ 4 and was thus removed from gvfs completely in version 1.23.92. blueman 2.1 will drop support for browsing files.
 
+## PolicyKit
+
+A couple of blueman features (PAN for example) require elevated privileges, usually root, and uses PolicyKit to manage this. Starting with version 2.1 (unreleased) blueman will not allow everyone to use these features anymore and will requires authentication. See [the PolicyKit](https://github.com/blueman-project/blueman/wiki/PolicyKit) page how Gnu+Linux distributions can add a PolicyKit rule to allow certain users or groups of users to use them without authentication.
+
 ## pulseaudio
 
 blueman supports using bluetooth audio services through pulseaudio. pulseaudio should pick up connected devices by itself. Note that the pulseaudio bluetooth module is a separate package in some operating systems.
