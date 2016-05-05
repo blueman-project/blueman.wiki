@@ -12,13 +12,6 @@ The Fedora package is available via [EPEL](https://fedoraproject.org/wiki/EPEL).
 
 [Official blueman package](http://packages.debian.org/search?keywords=blueman)
 
-Third-party APT repository with git snapshot versions:
-
-    deb https://cschramm.eu/blueman/debian/ blueman main
-    deb-src https://cschramm.eu/blueman/debian/ blueman main
-
-The `apt-transport-https` package is required for https sources.
-
 ## Fedora
 
 [Official blueman package](https://admin.fedoraproject.org/pkgdb/package/blueman/)
