@@ -20,7 +20,7 @@ blueman can use a file browser for browsing files on a remote device. The comman
 
 ## PolicyKit
 
-A couple of blueman features (PAN for example) require elevated privileges, usually root, and uses PolicyKit to manage this. Starting with version 2.1 (unreleased) blueman will not allow everyone to use these features anymore and will requires authentication. See [the PolicyKit](https://github.com/blueman-project/blueman/wiki/PolicyKit) page how Gnu+Linux distributions can add a PolicyKit rule to allow certain users or groups of users to use them without authentication.
+A couple of blueman features (NAP for example) require elevated privileges, usually root, and uses PolicyKit to manage this. Starting with version 2.1 (unreleased) blueman will not allow everyone to use these features anymore and will requires authentication. See [the PolicyKit](https://github.com/blueman-project/blueman/wiki/PolicyKit) page how Gnu+Linux distributions can add a PolicyKit rule to allow certain users or groups of users to use them without authentication.
 
 ## pulseaudio
 
