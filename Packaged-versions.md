@@ -12,10 +12,10 @@ The Fedora package is available via [EPEL](https://fedoraproject.org/wiki/EPEL).
 
 [Official blueman package](http://packages.debian.org/search?keywords=blueman)
 
-Third-party APT repository with git snapshot versions:
+Third-party APT repository with git snapshot versions (Python 3.5):
 
-    deb https://cschramm.eu/blueman/debian/ python3.4 main
-    deb-src https://cschramm.eu/blueman/debian/ python3.4 main
+    deb https://cschramm.eu/blueman/debian/ blueman main
+    deb-src https://cschramm.eu/blueman/debian/ blueman main
 
 Import the signing key with `curl https://cschramm.eu/blueman/debian/blueman.gpg.key | sudo apt-key add -`.
 
