@@ -57,7 +57,18 @@ If there are no controllers listed you either have,
  * The adapter is not supported by the Linux bluetooth stack.
 
 To check the later, you can find the hardware ID with `lsusb` or `lspci` depending on the interface to google for it.
-  
+
+## Pairing fails on the remote device's side wihout a pairing dialog showing
+
+There might be some issue when blueman tries to display the pairing notification. To confirm open `bluetoothctl`, enabled its agent with the `agent on` command, and issue a `pair` command for the device. You should get a request there. If not, you're having a more generic issue.
+
+To inspect the issue with notifications you can fire up a python console (something like `head -1 $(which blueman-applet)` should show you which python version blueman uses in case you have multiple) and type:
+
+```
+from blueman.gui.Notification import Notification
+Notification("Title", "Message", 0, [["action1", _("Action 1")], ["action2", _("Action 2")]])
+```
+
 ## A2DP audio device PAIRED but fails to connect.
   
   If the device pairs properly but fails to connect it may be that you need to install packages and/or enable options in BlueZ. For A2DP to work you need the pulseaudio bluetooth module installed and enabled. There are two good wiki pages from Debian [1] and Arch [2] that cover most, if not all, that is needed to set this up.
