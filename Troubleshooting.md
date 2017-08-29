@@ -60,9 +60,15 @@ To check the later, you can find the hardware ID with `lsusb` or `lspci` dependi
 
 ## Pairing fails on the remote device's side wihout a pairing dialog showing
 
-There might be some issue when blueman tries to display the pairing notification. To confirm open `bluetoothctl`, enabled its agent with the `agent on` command, and issue a `pair` command for the device. You should get a request there. If not, you're having a more generic issue.
+There might be some issue when blueman tries to display the pairing notification. To confirm, open `bluetoothctl`, enable its agent with the `agent on` command, and issue a `pair` command for the device. You should get a request there. If not, you're having a more generic issue.
 
-To inspect the issue with notifications you can fire up a python console (something like `head -1 $(which blueman-applet)` should show you which python version blueman uses in case you have multiple) and type:
+To inspect the issue with notifications, first type:
+
+```
+head -1 $(which blueman-applet)
+```
+
+This should show you which python version blueman uses in case you have multiple. Then fire up a python console and type: 
 
 ```
 from blueman.gui.Notification import Notification
@@ -85,3 +91,18 @@ Create a file in ``/etc/udev/rules.d/`` (eg 50-bluetooth-hci-auto-poweron.rules)
 ```
 ACTION=="add", SUBSYSTEM=="bluetooth", KERNEL=="hci[0-9]*", RUN+="/bin/hciconfig %k up"
 ```
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
