@@ -91,18 +91,3 @@ Create a file in ``/etc/udev/rules.d/`` (eg 50-bluetooth-hci-auto-poweron.rules)
 ```
 ACTION=="add", SUBSYSTEM=="bluetooth", KERNEL=="hci[0-9]*", RUN+="/bin/hciconfig %k up"
 ```
-***
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
