@@ -82,6 +82,31 @@ Notification("Title", "Message", 0, [["action1", _("Action 1")], ["action2", _("
   [1] https://wiki.debian.org/BluetoothUser/a2dp
 
   [2] https://wiki.archlinux.org/index.php/Bluetooth_headset
+
+If you are using GDM as a login manager and the required packages are installed and A2DP still fails to connect, there's a fix. GDM starts its own Pulseaduio session upon startup, grabs the A2DP sink, thus making it unavailable to the user session. The fix is to create a pulse config for the GDM session that disables bluetooth pulse module.
+
+Edit (and create directories as needed) `/var/lib/gdm/.config/pulse/default.pa` with the contents
+
+````
+#!/usr/bin/pulseaudio -nF
+#
+
+# load system wide configuration
+.include /etc/pulse/default.pa
+
+### unload driver modules for Bluetooth hardware
+.nofail
+
+.ifexists module-bluetooth-policy.so
+unload-module module-bluetooth-policy
+.endif
+
+.ifexists module-bluetooth-discover.so
+unload-module module-bluetooth-discover
+.endif
+
+.fail
+````
   
 ## Turn on bluetooth device on boot  
   
