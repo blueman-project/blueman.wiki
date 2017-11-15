@@ -4,10 +4,6 @@
 
 Official git snapshot package: [blueman-git](https://aur.archlinux.org/packages/blueman-git/)
 
-## CentOS
-
-The Fedora package is available via [EPEL](https://fedoraproject.org/wiki/EPEL).
-
 ## Debian GNU/Linux
 
 [Official blueman package](http://packages.debian.org/search?keywords=blueman)
@@ -23,7 +19,7 @@ The `apt-transport-https` package is required for https sources.
 
 ## Fedora
 
-[Official blueman package](https://admin.fedoraproject.org/pkgdb/package/blueman/)
+[Official blueman package](https://apps.fedoraproject.org/packages/blueman)
 
 ## Gentoo Linux
 
@@ -45,21 +41,9 @@ See Debian for git snapshots.
 
 [Official blueman package](http://software.opensuse.org/package/blueman)
 
-## Oracle Linux
-
-The Fedora package is available via [EPEL](https://fedoraproject.org/wiki/EPEL).
-
-## Red Hat Enterprise Linux
-
-The Fedora package is available via [EPEL](https://fedoraproject.org/wiki/EPEL).
-
 ## ROSA
 
 [Official blueman package](https://abf.rosalinux.ru/import/blueman)
-
-## Scientific Linux
-
-The Fedora package is available via [EPEL](https://fedoraproject.org/wiki/EPEL).
 
 ## Slackware
 
