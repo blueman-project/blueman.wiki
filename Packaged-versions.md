@@ -10,8 +10,10 @@ Official git snapshot package: [blueman-git](https://aur.archlinux.org/packages/
 
 Third-party APT repository with git snapshot versions (Python 3.5):
 
-    deb https://cschramm.eu/blueman/debian/ blueman main
-    deb-src https://cschramm.eu/blueman/debian/ blueman main
+    deb https://cschramm.eu/blueman/debian/ python3.5 main
+    deb-src https://cschramm.eu/blueman/debian/ python3.5 main
+
+A version built against python3.6 is also available.
 
 Import the signing key with `curl https://cschramm.eu/blueman/debian/blueman.gpg.key | sudo apt-key add -`.
 
