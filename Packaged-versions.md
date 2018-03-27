@@ -8,16 +8,23 @@ Official git snapshot package: [blueman-git](https://aur.archlinux.org/packages/
 
 [Official blueman package](http://packages.debian.org/search?keywords=blueman)
 
-Third-party APT repository with git snapshot versions (Python 3.5):
+Third-party APT repository with git snapshot versions.
+
+First install curl and apt-transport-https: ``apt-get install apt-transport-https curl``.
+
+Then add the public key to apt: ``curl https://cschramm.eu/blueman/debian/blueman.gpg.key | sudo apt-key add -``
+
+Next you need to add the sources to ``/etc/apt/sources.list``. Depending on you distro you either have python 3.5 or 3.6 so make sure to add the correct lines.
+
+python 3.5:
 
     deb https://cschramm.eu/blueman/debian/ python3.5 main
     deb-src https://cschramm.eu/blueman/debian/ python3.5 main
 
-A version built against python3.6 is also available.
+python 3.6:
 
-Import the signing key with `curl https://cschramm.eu/blueman/debian/blueman.gpg.key | sudo apt-key add -`.
-
-The `apt-transport-https` package is required for https sources.
+    deb https://cschramm.eu/blueman/debian/ python3.6 main
+    deb-src https://cschramm.eu/blueman/debian/ python3.6 main
 
 ## Fedora
 
