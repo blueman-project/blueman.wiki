@@ -72,7 +72,7 @@ This should show you which python version blueman uses in case you have multiple
 
 ```
 from blueman.gui.Notification import Notification
-Notification("Title", "Message", 0, [["action1", _("Action 1")], ["action2", _("Action 2")]])
+Notification("Title", "Message", 0, [["action1", "Action 1"], ["action2", "Action 2"]]).show()
 ```
 
 ## A2DP audio device PAIRED but fails to connect.
