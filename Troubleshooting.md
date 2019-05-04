@@ -109,7 +109,12 @@ unload-module module-bluetooth-discover
 ````
   
 ## Turn on bluetooth device on boot  
-  
+
+### Officially supported way
+
+As of BlueZ version 5.35 it is possible to configure this. In file ``/etc/bluetooth/main.conf`` look for ``AutoEnable`` option under ``[Policy]`` and change it from ``False`` to ``True``.
+
+### Deprecated way
 If you require turning on your bluetooth device at boot time automatically, for instance when you require keyboard / mouse support. You can add a **udev** rule to enable that. Additionally, you need to make sure you have the package **bluez-utils** installed.  
   
 Create a file in ``/etc/udev/rules.d/`` (eg 50-bluetooth-hci-auto-poweron.rules) with the following content.  
