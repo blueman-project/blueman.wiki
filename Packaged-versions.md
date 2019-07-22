@@ -16,12 +16,7 @@ Then add the public key to apt: ``curl https://cschramm.eu/blueman/debian/bluema
 
 Next you need to add the sources to ``/etc/apt/sources.list``. Pick the right Python version depending on your distribution.
 
-Python 3.5 (Debian 9 stretch, Ubuntu 14.04, Ubuntu 16.04, Linux Mint 17, Linux Mint 18):
-
-    deb https://cschramm.eu/blueman/debian/ python3.5 main
-    deb-src https://cschramm.eu/blueman/debian/ python3.5 main
-
-Python 3.6 (Ubuntu 18.04, Ubuntu 18.10, Linux Mint 19):
+Python 3.6 (Ubuntu 18.10):
 
     deb https://cschramm.eu/blueman/debian/ python3.6 main
     deb-src https://cschramm.eu/blueman/debian/ python3.6 main
