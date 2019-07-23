@@ -23,8 +23,8 @@ Python 3.6 (Ubuntu 18.10):
 
 Python 3.7 (Debian 10 buster, Ubuntu 19.04):
 
-    deb https://cschramm.eu/blueman/debian/ python3.6 main
-    deb-src https://cschramm.eu/blueman/debian/ python3.6 main
+    deb https://cschramm.eu/blueman/debian/ python3.7 main
+    deb-src https://cschramm.eu/blueman/debian/ python3.7 main
 
 ## Fedora
 
