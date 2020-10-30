@@ -13,9 +13,7 @@ It may also be useful to provide the debugging output from the next section, som
 
 ## Debugging blueman
 
-To retrieve useful information, the best starting point is to run `blueman-applet` from a Terminal window. It needs to be shut down, since only one instance may be running. You should always be able to do that with `killall blueman-applet`.
-
-__NOTE__ current master uses pythons logging module and to get debug output start ``blueman-applet`` with the ``--loglevel debug`` command line option.
+To retrieve useful information, the best starting point is to run `blueman-applet --loglevel debug` from a Terminal window. It needs to be shut down, since only one instance may be running. You should always be able to do that with `killall blueman-applet`.
 
 There will be plenty of output in the Terminal window, also including messages from blueman-manager. If you're unsure how to get behind a given problem, please provide the full output in your error report.
 
