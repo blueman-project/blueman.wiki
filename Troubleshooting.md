@@ -17,8 +17,6 @@ To retrieve useful information, the best starting point is to run `blueman-apple
 
 There will be plenty of output in the Terminal window, also including messages from blueman-manager. If you're unsure how to get behind a given problem, please provide the full output in your error report.
 
-The blueman-report tool is a simple helper to log blueman output. It also provides a way to comment on the steps you take while creating the log and uploads the commented log file.
-
 ## Debugging BlueZ
 
 Problems with bluetooth connections are often not related to blueman and debugging needs to be carried out on the underlying bluetoothd. bluetoothd log messages usually go to `/var/log/syslog`. To get debugging output, `bluetoothd` needs to get started with the `-d` switch. You can either stop the managed bluetooth service (e.g. `systemctl stop bluetooth.service` (systemd)) and start bluetoothd manually or add the `-d` switch to the service configuration (e.g. the `ExecStart` line in `/lib/systemd/system/bluetooth.service` (systemd)) and restart the managed service.
