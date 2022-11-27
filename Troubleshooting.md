@@ -21,6 +21,12 @@ There will be plenty of output in the Terminal window, also including messages f
 
 Problems with bluetooth connections are often not related to blueman and debugging needs to be carried out on the underlying bluetoothd. bluetoothd log messages usually go to `/var/log/syslog`. To get debugging output, `bluetoothd` needs to get started with the `-d` switch. You can either stop the managed bluetooth service (e.g. `systemctl stop bluetooth.service` (systemd)) and start bluetoothd manually or add the `-d` switch to the service configuration (e.g. the `ExecStart` line in `/lib/systemd/system/bluetooth.service` (systemd)) and restart the managed service.
 
+https://wiki.archlinux.org/title/bluetooth
+
+https://fedoraproject.org/wiki/How_to_debug_Bluetooth_problems
+
+https://wiki.ubuntu.com/DebuggingBluetooth
+
 ## No adapter or not able to turn on bluetooth
 
 To test if your device is recognized by BlueZ you can use tools that list all Bluetooth devices on your machine. The following command are supposed to be run from a __terminal__.
