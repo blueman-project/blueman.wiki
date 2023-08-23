@@ -45,7 +45,7 @@ If there are no controllers listed you either have,
 
 To check the later, you can find the hardware ID with `lsusb` or `lspci` depending on the interface to google for it.
 
-## Pairing fails on the remote device's side wihout a pairing dialog showing
+## Pairing fails on the remote device's side without a pairing dialog showing
 
 There might be some issue when blueman tries to display the pairing notification. To confirm, open `bluetoothctl`, enable its agent with the `agent on` command, and issue a `pair` command for the device. You should get a request there. If not, you're having a more generic issue.
 
