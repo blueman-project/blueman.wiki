@@ -30,7 +30,7 @@ https://wiki.ubuntu.com/DebuggingBluetooth
 ## No adapter or not able to turn on bluetooth
 
 To test if your device is recognized by BlueZ you can use tools that list all Bluetooth devices on your machine. The following command are supposed to be run from a __terminal__.
- * For Bluez version 5 run `bluetoothctl list`
+ * For Bluez version 5 run ```bluetoothctl list```
 
 Example output
 ```
@@ -39,8 +39,9 @@ Example output
 [NEW] Device 6C:83:36:B9:C6:D6 Galaxy Nexus
 ```
 
-If there are no controllers listed you either have,
+If there are no controllers listed, then adapter is not working:
  * A hardware killswitch enabled, usually called "airplane mode".
+ * Softwere/hardwere issue - **reboot** may help.
  * The adapter is not supported by the Linux bluetooth stack.
 
 To check the later, you can find the hardware ID with `lsusb` or `lspci` depending on the interface to google for it.
